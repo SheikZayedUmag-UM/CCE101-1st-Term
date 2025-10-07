@@ -1,0 +1,34 @@
+package FinalLabExam;
+
+import java.util.Scanner;
+
+public class Umag_SheikZayed_Final {
+
+    public static void main(String[] args) {
+        
+        // a Scanner object for user input    
+        Scanner scanner = new Scanner(System.in);
+        
+        // Ask user to enter the total seconds
+        System.out.print("Enter total seconds: ");
+        int totalSeconds = scanner.nextInt();
+        
+        // Process to Calculate hours, minutes, and seconds
+        int hours = totalSeconds / 3600;               // hours = total / 3600
+        int remainingSeconds = totalSeconds % 3600;    // remaining = total % 3600
+        int minutes = remainingSeconds / 60;           // minutes = remaining / 60
+        int seconds = remainingSeconds % 60;           // seconds = remaining % 60
+        
+        // Display the breakdown
+        System.out.println("\nTIME BREAKDOWN");
+        System.out.printf("Hours: %d\n", hours);
+        System.out.printf("Minutes: %d\n", minutes);
+        System.out.printf("Seconds: %d\n", seconds);
+        
+        // Display the formatted time (HH:MM:SS)
+        System.out.printf("\nFormatted Time: %02d:%02d:%02d\n", hours, minutes, seconds);
+        
+        // Close the scanner
+        scanner.close();
+    }
+}
